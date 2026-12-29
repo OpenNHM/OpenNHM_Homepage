@@ -2,7 +2,7 @@ baseurl = "https://opennhm.org"
 # baseurl = "/"
 title = "OpenNHM"
 theme = "hugo-theme-cleanwhite"
-languageCode = "en-us"
+locale = "en-us"
 # Enable comments by entering your Disqus shortname
 disqusShortname = ""
 # comment as GA as not used
