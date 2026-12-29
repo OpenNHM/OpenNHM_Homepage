@@ -43,11 +43,19 @@ Final report of phase 1, giving an overview of our work, the publications and in
 
 - Declan KNIES, John SYKES, Pascal HAEGELI. **[An automated method for regional avalanche alpha-angle characterization based in Western Canada](https://doi.org/10.15788/1790099370)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 2030-2037, conference ext. abstract / proceedings paper. (2026).
 
+- Jan-Thomas FISCHER, Paula SPANNRING, Christoph HESSELBACH, Andreas HUBER, Anna WIRBEL, Anselm KÖHLER, Betty SOVILLA, Peter GAUER, Scott THUMLERT. **[Towards a technical and communication scheme for avalanche size classification](https://doi.org/10.15788/1790098722)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 507-514, conference ext. abstract / proceedings paper. (2026).
+
+- Peter GAUER, Callum TREGASKIS, Anselm KÖHLER, Anna WIRBEL, Richard KOSCHUCH. **[Evaluating simulations against measured radar spectra from an avalanche event](https://doi.org/10.15788/1790098779)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 1047-1053, conference ext. abstract / proceedings paper. (2026).
+
 - Paula SPANNRING, Christoph HESSELBACH, Andreas HUBER, Jan-Thomas FISCHER. **[Towards a model chain for an automated thalweg identification](https://doi.org/10.5194/egusphere-egu26-10580)**. EGU General Assembly 2026, Vienna, Austria, conference abstracts (not reviewed). (2026).
 
 - Julian LAHRSSEN, Paula SPANNRING, Felix OESTERLE, Jan-Thomas FISCHER, Karl HAGEN, Markus MOSER, Lisa PUSCHMANN, Johannes KAMMERLANDER, Christian SCHEIDL, Roland KAITNA. **[Interplay between input hydrograph and flow resistance within the open-source debris-flow framework DebrisFrame](https://doi.org/10.5194/egusphere-egu26-12647)**. EGU General Assembly 2026, Vienna, Austria, conference poster. (2026).
 
 - Andreas HUBER, Felix OESTERLE, Jan-Thomas FISCHER. **[SRPrax Projekt-Bericht](https://doi.org/10.5281/zenodo.24133869)**. Zenodo, project report. (2026).
+
+- Julian LAHRSSEN, Christian SCHEIDL, Ingrid REIWEGER, Roland KAITNA, Paula SPANNRING, Felix OESTERLE, Karl HAGEN, Jan-Thomas FISCHER, Johannes KAMMERLANDER, Markus MOSER, Lisa PUSCHMANN, Kilian HEIL. **1. Zwischenbericht zum Kooperationsprojekt DebrisFrame – The Open Debris-Flow Framework**. Project report. (2026).
+
+- Michael NEUHAUSER. **[Particle tracking in snow avalanches](https://ulb-dok.uibk.ac.at/ulbtirolhs/content/titleinfo/13003668)**. Universität Innsbruck, doctoral dissertation. (2026).
 
 ## 2025
 
