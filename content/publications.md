@@ -21,6 +21,32 @@ Final report of phase 1, giving an overview of our work, the publications and in
 
 # Publications
 
+## 2026
+
+- Anna WIRBEL. **OpenNHM - digitale Werkzeuge im Naturgefahrenmanagement**. QGIS Anwendertreffen 2026, Traunkirchen, conference presentation. (2026).
+
+- Andreas HUBER, Christoph HESSELBACH, Felix OESTERLE, Jan-Thomas FISCHER, Matthias GRANIG, Christian TOLLINGER. **Projekt SRPrax - Vereinfachte Beurteilungshilfen für Schneerutsche in der WLV Praxis**. Lawinenworkshop 2026, Innsbruck, 13.10.2026, conference presentation. (2026).
+
+- Anna WIRBEL, Felix OESTERLE, Guillaume CHAMBON, Thierry FAUG, Johan GAUME, Julia GLAUS, Stefan HERGARTEN, Dieter ISSLER, Yoichi ITO, Marco MARTINI, Martin MERGILI, Matthias RAUTER, Jörg ROBL, Giorgio ROSATTI, Kae TSUNEMATSU, Christian TOLLINGER, Hervé VICARI, Daniel ZUGLIANI, Jan-Thomas FISCHER. **[ISeeSnow v1.0 – a pilot study for snow avalanche model intercomparison of thickness-integrated shallow flow approaches and beyond](https://doi.org/10.5194/egusphere-2025-6053)**. EGUsphere, preprint. (2026).
+
+- Andreas HUBER, Christoph HESSELBACH, Felix OESTERLE, Matthias GRANIG, Christian TOLLINGER, Jan-Thomas FISCHER. **[Improving the data basis for the practical assessment of snow slide impacts for practical avalanche engineering and hazard mapping applications in Austria](https://doi.org/10.15788/1790098818)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 1753-1760, conference ext. abstract / proceedings paper. (2026).
+
+- Kalin MARKOV, Yves BÜHLER, Andreas HUBER, Momchil PANAYOTOV. **[Machine learning for automated Avalanche Terrain Exposure Scale classification - a comparison of two approaches](https://doi.org/10.15788/1790098776)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 1039-1048, conference ext. abstract / proceedings paper. (2026).
+
+- Paula SPANNRING, Christoph HESSELBACH, Andreas HUBER, Anna WIRBEL, Felix OESTERLE, John SYKES, Alberto MARIANI, Declan KNIES, Jan-Thomas FISCHER. **[Towards an automated avalanche thalweg analysis to identify and compare avalanche terrain](https://doi.org/10.15788/1790098407)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 755-762, conference ext. abstract / proceedings paper. (2026).
+
+- John SYKES, Declan KNIES, Pascal HAEGELI, Kristin ANTHONY-MALONE, Grant STATHAM. **[AutoATES v3.0: Automated ATES mapping at scale across Western Canada](https://doi.org/10.15788/1790099379)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 2139-2148, conference ext. abstract / proceedings paper. (2026).
+
+- John SYKES, Stephan HARVEY, Paula SPANNRING, Christoph HESSELBACH, Kalin MARKOV, Pascal HAEGELI, Grant STATHAM. **[Characterizing differences among automated avalanche terrain mapping approaches: A multi-institution comparison at Rogers Pass, Canada](https://doi.org/10.15788/1790098425)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 2159-2166, conference ext. abstract / proceedings paper. (2026).
+
+- Declan KNIES, John SYKES, Pascal HAEGELI. **[An automated method for regional avalanche alpha-angle characterization based in Western Canada](https://doi.org/10.15788/1790099370)**. International Snow Science Workshop Proceedings 2026, Whistler, BC, 2030-2037, conference ext. abstract / proceedings paper. (2026).
+
+- Paula SPANNRING, Christoph HESSELBACH, Andreas HUBER, Jan-Thomas FISCHER. **[Towards a model chain for an automated thalweg identification](https://doi.org/10.5194/egusphere-egu26-10580)**. EGU General Assembly 2026, Vienna, Austria, conference abstracts (not reviewed). (2026).
+
+- Julian LAHRSSEN, Paula SPANNRING, Felix OESTERLE, Jan-Thomas FISCHER, Karl HAGEN, Markus MOSER, Lisa PUSCHMANN, Johannes KAMMERLANDER, Christian SCHEIDL, Roland KAITNA. **[Interplay between input hydrograph and flow resistance within the open-source debris-flow framework DebrisFrame](https://doi.org/10.5194/egusphere-egu26-12647)**. EGU General Assembly 2026, Vienna, Austria, conference poster. (2026).
+
+- Andreas HUBER, Felix OESTERLE, Jan-Thomas FISCHER. **[SRPrax Projekt-Bericht](https://doi.org/10.5281/zenodo.24133869)**. Zenodo, project report. (2026).
+
 ## 2025
 
 - Patrick KOMON, Gerald KIMMERSDORFER, Markus RAMPP, Paula SPANNRING, Felix OESTERLE, Jan-Thomas FISCHER, Adam CELAREK, Manuela WALDNER. **[weBIGeo: Interaktive Lawinensimulation im Web](https://doi.org/10.34726/11439)**. Tagungsband des 6. internationalen Lawinensymposiums, 6. Lawinen Symposium Graz 2025. (2025).
