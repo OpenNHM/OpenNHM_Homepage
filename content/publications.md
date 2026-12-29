@@ -25,6 +25,8 @@ Final report of phase 1, giving an overview of our work, the publications and in
 
 - Anna WIRBEL. **OpenNHM - digitale Werkzeuge im Naturgefahrenmanagement**. QGIS Anwendertreffen 2026, Traunkirchen, conference presentation. (2026).
 
+- Felix OESTERLE. **Übersicht AvaFrame mit den neuen Modulen**. Lawinenworkshop 2026, Innsbruck, 13.10.2026, conference presentation. (2026).
+
 - Andreas HUBER, Christoph HESSELBACH, Felix OESTERLE, Jan-Thomas FISCHER, Matthias GRANIG, Christian TOLLINGER. **Projekt SRPrax - Vereinfachte Beurteilungshilfen für Schneerutsche in der WLV Praxis**. Lawinenworkshop 2026, Innsbruck, 13.10.2026, conference presentation. (2026).
 
 - Anna WIRBEL, Felix OESTERLE, Guillaume CHAMBON, Thierry FAUG, Johan GAUME, Julia GLAUS, Stefan HERGARTEN, Dieter ISSLER, Yoichi ITO, Marco MARTINI, Martin MERGILI, Matthias RAUTER, Jörg ROBL, Giorgio ROSATTI, Kae TSUNEMATSU, Christian TOLLINGER, Hervé VICARI, Daniel ZUGLIANI, Jan-Thomas FISCHER. **[ISeeSnow v1.0 – a pilot study for snow avalanche model intercomparison of thickness-integrated shallow flow approaches and beyond](https://doi.org/10.5194/egusphere-2025-6053)**. EGUsphere, preprint. (2026).
