@@ -23,7 +23,11 @@ Final report of phase 1, giving an overview of our work, the publications and in
 
 ## 2026
 
-- Anna WIRBEL. **OpenNHM - digitale Werkzeuge im Naturgefahrenmanagement**. QGIS Anwendertreffen 2026, Traunkirchen, conference presentation. (2026).
+- Anna WIRBEL, Felix OESTERLE, Jan-Thomas FISCHER. **OpenNHM - digitale Werkzeuge im Naturgefahrenmanagement**. QGIS Anwendertreffen 2026, Traunkirchen, conference presentation. (2026).
+
+- Anna WIRBEL, Felix OESTERLE. **From How? to Why? From snow mechanics to hazard maps: transferring knowledge to operational users**. SnowMeca 2.0 Workshop, SLF Davos, December 2026, conference presentation. (2026).
+
+- Felix OESTERLE, Anna WIRBEL, Jan-Thomas FISCHER. **AvaFrame / OpenNHM**. NVE Meeting, February 2026, contribution at a meeting. (2026).
 
 - Felix OESTERLE. **Übersicht AvaFrame mit den neuen Modulen**. Lawinenworkshop 2026, Innsbruck, 13.10.2026, conference presentation. (2026).
 
